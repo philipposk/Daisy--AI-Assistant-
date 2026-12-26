@@ -102,7 +102,7 @@ export default function Home() {
         </p>
         <div style={{ display: "flex", gap: "0.75rem", flexWrap: "wrap", marginBottom: "1.5rem" }}>
           <a href="#install" className="btn btn-primary">
-            Download for macOS →
+            Install from source →
           </a>
           <a
             href="https://github.com/philipposk/Daisy--AI-Assistant-"
@@ -171,18 +171,17 @@ export default function Home() {
             <span className="install-tag">Available now</span>
             <h3 style={{ fontWeight: 700, marginBottom: "0.5rem" }}>From GitHub</h3>
             <p style={{ color: "var(--fg-muted)", fontSize: "0.9rem", marginBottom: "1rem" }}>
-              Clone the repo, run the setup script, open the local web UI.
+              In Terminal on your Mac, paste these commands from a folder where you want to keep Daisy.
             </p>
             <pre className="code-block">
-              <code>{`git clone https://github.com/philipposk/Daisy--AI-Assistant-
-cd "Daisy -AI Assistant- 1.6"
-./setup.sh
-python3 daisy_app.py --port 5188
-open http://localhost:5188/`}</code>
+              <code>{`git clone https://github.com/philipposk/Daisy--AI-Assistant- daisy-source &&
+cd "daisy-source/Daisy -AI Assistant- 1.6" &&
+./setup.sh &&
+./venv/bin/python daisy_app.py --port 5188`}</code>
             </pre>
             <p style={{ color: "var(--fg-muted)", fontSize: "0.85rem", marginTop: "0.85rem" }}>
-              You&apos;ll also need an API key (OpenAI, Anthropic, Groq, or local Ollama).
-              Stored in the macOS Keychain — never on disk in plain text.
+              Daisy opens its own window or your default browser. Keep Terminal open while using it.
+              For cloud models, configure a provider key in macOS Keychain; local Ollama doesn&apos;t need a cloud key.
             </p>
           </div>
 
